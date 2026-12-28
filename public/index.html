@@ -22,7 +22,7 @@ p{margin:0;max-width:62ch}a{color:inherit}img,svg{max-width:100%;display:block}
 :focus-visible{outline:3px solid var(--ro);outline-offset:3px;border-radius:6px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:14px;border:0;background:var(--az);color:#fff;font:700 17px/1.2 Figtree,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}.btn.ro{background:var(--ro2)}.btn.cl{background:#fff;color:var(--az)}.btn svg{width:22px;height:22px;flex:none}
-.aviso{background:var(--az);color:#fff;font-size:15px;text-align:center;padding:10px 16px}.aviso a{color:var(--am);font-weight:700}
+.aviso{background:var(--az);color:#fff;font-size:15px;text-align:center;padding:10px 16px}.aviso a{color:var(--am);font-weight:700;display:inline-block;padding:10px 4px;margin:-10px -4px}
 header{position:sticky;top:0;z-index:9;background:var(--am)}
 header .w{display:flex;align-items:center;gap:26px;min-height:76px}
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 19px/1.1 Gabarito,"Trebuchet MS",sans-serif;color:var(--az);margin-right:auto}
@@ -53,10 +53,10 @@ blockquote{margin:0;font:600 clamp(23px,2.6vw,34px)/1.28 Gabarito,"Trebuchet MS"
 .pre .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px 72px}details{border-bottom:2px solid #DDE4F1}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:18px 0;font-weight:700;font-size:19px;color:var(--az)}summary::-webkit-details-marker{display:none}summary::after{content:"+";font:700 28px/1 Gabarito,sans-serif;color:var(--ro2)}details[open] summary::after{content:"–"}details p{padding-bottom:20px}
 .con{background:var(--az);color:#fff}.con h2,.con h3{color:#fff}.con .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
 form{background:#fff;color:var(--tx);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;gap:16px}label{font-weight:600;display:grid;gap:6px}input,select{font:16px Figtree,"Segoe UI",sans-serif;min-height:50px;border:2px solid #C7D1E6;border-radius:12px;padding:10px 14px;background:#fff;color:var(--tx);width:100%}
-.sed{display:grid;gap:22px;margin-top:28px}.sed a{color:var(--am);font-weight:700}
+.sed{display:grid;gap:12px;margin-top:28px}.sed a{color:var(--am);font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding-right:16px}
 footer{background:#15123F;color:#D9DDF2;padding:26px 0;font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
 .fijo{display:none}
-@media(max-width:960px){nav{display:none}.hero .w{grid-template-columns:minmax(0,1fr);gap:0}.hero .t{padding-block:26px 6px}.hero .dib{margin-inline:calc(-1*max(20px,3vw))}.panel,.sellos .g,.tec,.tal .g,.dir .w,.pre .g,.con .g{grid-template-columns:minmax(0,1fr);gap:28px}.sellos .g>div:first-child{position:static}.pasos{grid-template-columns:minmax(0,1fr)}.cif{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px}.cif div:first-child{grid-column:1/-1}.dir img{max-width:420px}}
+@media(max-width:960px){nav{display:none}.hero .w{grid-template-columns:minmax(0,1fr);gap:0}.hero .t{padding-block:26px 6px}.hero .dib{margin-inline:calc(-1*max(20px,3vw))}.panel,.sellos .g,.tec,.tal .g,.dir .w,.pre .g,.con .g{grid-template-columns:minmax(0,1fr);gap:28px}.sellos .g>div:first-child{position:static}.pasos{grid-template-columns:minmax(0,1fr)}.cif{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px;align-items:start}.cif div:first-child{grid-column:1/-1}.dir img{max-width:420px}}
 @media(max-width:640px){body{padding-bottom:76px}header .btn{display:none}.hero p{font-size:18px;margin:14px 0 20px}.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button:first-child{grid-column:1/-1}.fijo{display:flex;position:fixed;inset:auto 0 0;z-index:10;background:#fff;padding:10px 16px;box-shadow:0 -4px 20px #1f1c5730}.fijo .btn{flex:1}.cif b{font-size:34px}.cif span{font-size:15px}.tec img{min-height:240px}.acc .btn{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
