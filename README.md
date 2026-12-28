@@ -4,13 +4,13 @@ Demo de una nueva portada web. **No es el sitio oficial del colegio.**
 
 ## Verla
 
-Abre `index.html` en el navegador. Es un solo archivo, sin dependencias; solo las tipografías se cargan desde Google Fonts.
+Abre `public/index.html` en el navegador. Es un solo archivo, sin dependencias; solo las tipografías se cargan desde Google Fonts.
 
 Los botones de WhatsApp abren el número real del colegio. No envíes mensajes de prueba.
 
 ## Editarla
 
-Requiere Node.js. Edita los archivos de `src/` y vuelve a generar `index.html`:
+Requiere Node.js. Edita los archivos de `src/` y vuelve a generar `public/index.html`:
 
 ```
 npm run build
@@ -21,9 +21,9 @@ npm run build
 | `src/sitio.html` | Textos, estilos e interacción |
 | `src/ilustracion.js` | Ilustración de los estudiantes (SVG) |
 | `src/img/` | Insignia y fotos |
-| `src/armar.js` | Une todo en `index.html` |
+| `src/armar.js` | Une todo en `public/index.html` |
 
-No edites `index.html` a mano: se sobrescribe al generar.
+No edites `public/index.html` a mano: se sobrescribe al generar.
 
 ## Antes de usarla como sitio oficial
 

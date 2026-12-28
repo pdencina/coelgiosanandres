@@ -1,4 +1,4 @@
-// Une la plantilla, la ilustración y las fotos en un solo index.html. Uso: npm run build
+// Une la plantilla, la ilustración y las fotos en public/index.html. Uso: npm run build
 const fs = require('fs'), path = require('path');
 const { escena } = require('./ilustracion.js');
 
@@ -13,5 +13,7 @@ const html = fs.readFileSync(path.join(__dirname, 'sitio.html'), 'utf8').replace
   if (!(k in datos)) throw new Error('Falta el dato: ' + k);
   return datos[k];
 });
-fs.writeFileSync(path.join(__dirname, '..', 'index.html'), html);
-console.log('index.html', Math.round(html.length / 1024) + ' KB');
+const salida = path.join(__dirname, '..', 'public');
+fs.mkdirSync(salida, { recursive: true });
+fs.writeFileSync(path.join(salida, 'index.html'), html);
+console.log('public/index.html', Math.round(html.length / 1024) + ' KB');
