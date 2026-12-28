@@ -20,7 +20,8 @@ npm run build
 |---|---|
 | `src/sitio.html` | Textos, estilos e interacción |
 | `src/ilustracion.js` | Ilustración de los estudiantes (SVG) |
-| `src/img/` | Insignia y fotos |
+| `src/escudo.js` | Escudo en vector y trazos de la animación de entrada |
+| `src/img/` | Fotos |
 | `src/armar.js` | Une todo en `public/index.html` |
 
 No edites `public/index.html` a mano: se sobrescribe al generar.
