@@ -1,0 +1,7 @@
+{
+  "name": "propuesta-san-andres",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Propuesta de portada web para el Colegio San Andrés de Colina",
+  "scripts": { "build": "node src/armar.js" }
+}

@@ -1,0 +1,33 @@
+# Propuesta de portada: Colegio San Andrés de Colina
+
+Demo de una nueva portada web. **No es el sitio oficial del colegio.**
+
+## Verla
+
+Abre `index.html` en el navegador. Es un solo archivo, sin dependencias; solo las tipografías se cargan desde Google Fonts.
+
+Los botones de WhatsApp abren el número real del colegio. No envíes mensajes de prueba.
+
+## Editarla
+
+Requiere Node.js. Edita los archivos de `src/` y vuelve a generar `index.html`:
+
+```
+npm run build
+```
+
+| Archivo | Qué contiene |
+|---|---|
+| `src/sitio.html` | Textos, estilos e interacción |
+| `src/ilustracion.js` | Ilustración de los estudiantes (SVG) |
+| `src/img/` | Insignia y fotos |
+| `src/armar.js` | Une todo en `index.html` |
+
+No edites `index.html` a mano: se sobrescribe al generar.
+
+## Antes de usarla como sitio oficial
+
+- Confirmar con el colegio la gratuidad, los teléfonos y las jornadas.
+- Confirmar la autorización de uso de las fotos. La insignia y las fotos pertenecen al colegio.
+- Quitar el aviso de propuesta y la etiqueta `noindex`, que hoy evita que aparezca en Google.
+- Agregar los datos estructurados `School` de schema.org.
